@@ -213,10 +213,10 @@ const Footer = () => {
                   <div>
                     <p className="text-xs text-muted-foreground">Telefone / WhatsApp</p>
                     <a
-                      href="https://wa.me/5598982450008"
+                      href="https://wa.me/5598985567193"
                       className="text-sm font-medium text-foreground hover:text-primary transition-colors"
                     >
-                      (98) 98245-0008
+                      (98) 98556-7193
                     </a>
                   </div>
                 </div>

@@ -99,7 +99,7 @@ const ParticleBackground = () => {
 const Linktree = () => {
     const links = [
         { icon: Globe, label: "Nosso Site", href: "https://rrtecnol.com.br/", description: "Conheça nossos serviços" },
-        { icon: MessageCircle, label: "WhatsApp", href: "https://api.whatsapp.com/send/?phone=559888956818&text&type=phone_number&app_absent=0", description: "Fale conosco agora" },
+        { icon: MessageCircle, label: "WhatsApp", href: "https://api.whatsapp.com/send/?phone=5598985567193&text&type=phone_number&app_absent=0", description: "Fale conosco agora" },
         { icon: Mail, label: "Email", href: "mailto:contato@rrtecnol.com.br", description: "Envie um email" },
     ];
 

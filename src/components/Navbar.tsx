@@ -139,7 +139,7 @@ const Navbar = () => {
               </motion.a>
             ))}
             <a
-              href="https://api.whatsapp.com/send/?phone=559888956818&text&type=phone_number&app_absent=0"
+              href="https://api.whatsapp.com/send/?phone=5598985567193&text&type=phone_number&app_absent=0"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -224,7 +224,7 @@ const Navbar = () => {
               </a>
             ))}
             <a
-              href="https://api.whatsapp.com/send/?phone=559888956818&text&type=phone_number&app_absent=0"
+              href="https://api.whatsapp.com/send/?phone=5598985567193&text&type=phone_number&app_absent=0"
               target="_blank"
               rel="noopener noreferrer"
               className="w-fit"

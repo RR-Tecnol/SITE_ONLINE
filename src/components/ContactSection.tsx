@@ -57,8 +57,8 @@ const ContactSection = () => {
     {
       icon: Phone,
       title: "Telefone",
-      value: "(98) 9 8895-6818",
-      href: "https://api.whatsapp.com/send/?phone=559888956818&text&type=phone_number&app_absent=0",
+      value: "(98) 98556-7193",
+      href: "https://api.whatsapp.com/send/?phone=5598985567193&text&type=phone_number&app_absent=0",
     },
     {
       icon: MapPin,
