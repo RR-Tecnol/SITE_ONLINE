@@ -5,7 +5,6 @@ import { useNavigate } from "react-router-dom";
 import upgradeLogo from "@/assets/logos/upgrade.png";
 import gestaoLogo from "@/assets/logos/gestao.png";
 import genteLogo from "@/assets/logos/gente.png";
-import vidaiLogo from "@/assets/logos/vidai.png";
 import astreiaLogo from "@/assets/logos/astreia.png";
 import susgeriLogo from "@/assets/logos/susgeri.png";
 
@@ -18,7 +17,6 @@ const ProductsSection = () => {
     { logo: upgradeLogo, name: "Upgrade" },
     { logo: gestaoLogo, name: "Gestão Sobre Rodas" },
     { logo: genteLogo, name: "Sistema Gente" },
-    { logo: vidaiLogo, name: "Vidai" },
     { logo: astreiaLogo, name: "AstréIA" },
     { logo: susgeriLogo, name: "Susgeri" },
   ];
@@ -98,9 +96,6 @@ const ProductsSection = () => {
                   }
                   if (product.name === "Gestão Sobre Rodas") {
                     navigate("/gestao-sobre-rodas");
-                  }
-                  if (product.name === "Vidai") {
-                    navigate("/vidai");
                   }
                   if (product.name === "Susgeri") {
                     navigate("/susgeri");

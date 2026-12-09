@@ -30,7 +30,6 @@ const Navbar = () => {
     { name: "AstréIA", description: "Assistente Jurídico com IA", href: "/astreia" },
     { name: "UPGRADE", description: "Tecnologia Educacional", href: "/upgrade" },
     { name: "Gestão Sobre Rodas", description: "Gestão de ações de saúde", href: "/gestao-sobre-rodas" },
-    { name: "VidAI", description: "Gestão Clínica com IA", href: "/vidai" },
     { name: "SUSGERI", description: "Saúde Gerencial e Integrado", href: "/susgeri" },
   ];
 

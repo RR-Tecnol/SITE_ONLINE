@@ -10,7 +10,6 @@ import Gente from "./pages/produtos/Gente";
 import Astreia from "./pages/produtos/Astreia";
 import Upgrade from "./pages/produtos/Upgrade";
 import GestaoSobreRodas from "./pages/produtos/GestaoSobreRodas";
-import Vidai from "./pages/produtos/Vidai";
 import Susgeri from "./pages/produtos/Susgeri";
 
 const queryClient = new QueryClient();
@@ -29,7 +28,6 @@ const App = () => (
           <Route path="/astreia" element={<Astreia />} />
           <Route path="/upgrade" element={<Upgrade />} />
           <Route path="/gestao-sobre-rodas" element={<GestaoSobreRodas />} />
-          <Route path="/vidai" element={<Vidai />} />
           <Route path="/susgeri" element={<Susgeri />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
